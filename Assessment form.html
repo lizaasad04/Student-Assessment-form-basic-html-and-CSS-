@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Student Form</title>
+        <style>
+            body{
+                font-family:Arial,sans-serif;
+                background-color:#5177bae2;
+                padding: 20px;
+            }
+            .container{
+                background-color: rgba(118, 150, 224, 0.875);
+                width: 500px;
+                margin: 40px auto;
+                padding: 35px;
+                border-radius: 12px;
+                box-shadow:0 8px 25px rgba(0,0,0,0.08);
+            }
+            h1{
+                color:rgb(28, 61, 90);
+                text-align: center;
+            }
+            p{
+                text-align:center;
+                color:rgb(32, 43, 111);
+            }
+            label{
+                display:block;
+                margin-top:20px;
+                font-weight: bold;
+            }
+            input{
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                border: 1px solid #562a2a;
+                border-radius: 3px;
+                box-sizing: border-box;
+            }
+            textarea{
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                border: 1px solid #aeaeae;
+                border-radius: 3px;
+                box-sizing: border-box;
+            }
+            select{
+                width: 100%;
+                padding: 10px;
+                margin-top: 5px;
+                border: 1px solid #ddd;
+                border-radius: 3px;
+                box-sizing: border-box;
+            }
+            .checkbox-group{
+                margin-top:5px;
+            }
+            input[type='checkbox']{
+                width:auto;
+                margin-right:10px;
+            }
+            button{
+            width: 100%;
+            background: linear-gradient(135deg, #0066cc, #004a99);
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 25px;
+            transition: 0.2s;
+            }
+            button:hover{
+                transform:translateY(-2px);
+                opacity:0.95;
+            }
+
+            .radio-group{
+            margin-top: 5px;
+            }
+
+            .radio-item{
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 6px;
+            }
+
+            .radio-item label{
+            display: inline;
+            font-weight: normal;
+            margin: 0;
+            }
+
+            input[type='radio']{
+            width: auto;
+            margin: 0;
+            }   
+            .logo{
+                width: 100px;
+                display:block;
+                margin:0 auto 20px auto;
+            }
+            input,textarea,select{
+                transition:0.2s;
+            }
+            input:focus, textarea:focus,select:focus{
+                outline:none;
+                border-color:#0066cc;
+                box-shadow: 0 0 5px rgba(0,102,204,0.2);
+            }
+
+        </style>
+    </head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="air-university-logo-1.png" class="logo" alt="University Logo">
+        <h1>Student Assessment Form</h1>    
+        <p>The purpose of this form is to gather essential academic data, enabling the Academic Support Team to provide you with the most relevant and customized support for Semester 1. We maintain the highest standards of data privacy, all information is strictly confidential and restricted to the Academic Support Team's use.</p>
+        </div>
+
+        <form>
+            <label>Full Name *</label>
+            <input type="text" placeholder="enter your name" required>
+            <label>Roll number * </label>
+            <input type="text" placeholder="enter your roll number" required>
+            <label>Program *</label>
+            <div class="checkbox-group">
+                <input type="checkbox" name="program">Artifical intelligence (AI)<br>
+                <input type="checkbox" name="program">Data Sceince (DS)
+            </div>
+
+
+            <label>Programming Fundamental mid term marks *</label>
+            <input type="text" placeholder="marks" required>
+
+            <label>ICT mid term marks *</label>
+            <input type="text" placeholder="marks" required>
+
+            <label>Applied physics mid term marks *</label>
+            <input type="text" placeholder="marks" required>
+
+            <label>Functional English mid term marks *</label>
+            <input type="text" placeholder="marks" required>
+
+            <label>Islamic Studies and Ethics Mid Term Marks *</label>
+            <input type="text" placeholder="marks" required>
+
+            <label>Pak Studies Mid Term Marks *</label>
+            <input type="text" placeholder="marks" required>
+
+            <label>Intermediate program</label>
+            <select required>
+                <option>options</option>
+                <option>Computer sceince</option>
+                <option>Pre-engineering</option>
+                <option>Pre-medical</option>
+            </select>
+
+            <label>Session <span class="required">*</span></label>
+            <div class="radio-group">
+                <div class="radio-item">
+                    <input type="radio" id="morning" name="session" value="Morning" required>
+                    <label for="morning">Morning</label>
+                </div>
+                <div class="radio-item">
+                    <input type="radio" id="evening" name="session" value="Evening" required>
+                    <label for="evening">Evening</label>
+                </div>
+            </div>
+
+            <label>Comments</label>
+            <textarea rows="4" placeholder="Any additional comments..."></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
+
